@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "waystone:block/relay_node" }
+  }
+}

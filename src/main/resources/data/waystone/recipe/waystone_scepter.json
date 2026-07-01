@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    " E ",
+    " B "
+  ],
+  "key": {
+    "A": { "item": "minecraft:amethyst_shard" },
+    "E": { "item": "minecraft:echo_shard" },
+    "B": { "item": "minecraft:blaze_rod" }
+  },
+  "result": { "id": "waystone:waystone_scepter", "count": 1 }
+}

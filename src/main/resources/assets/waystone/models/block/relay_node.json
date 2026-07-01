@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "minecraft:block/stone_bricks",
+    "down": "minecraft:block/obsidian",
+    "up": "minecraft:block/amethyst_block",
+    "north": "minecraft:block/stone_bricks",
+    "south": "minecraft:block/stone_bricks",
+    "east": "minecraft:block/stone_bricks",
+    "west": "minecraft:block/stone_bricks"
+  }
+}
