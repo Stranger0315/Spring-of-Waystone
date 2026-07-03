@@ -80,6 +80,8 @@ neoForge {
             client()
             // Comma-separated list of namespaces to load gametests from. Empty = all namespaces.
             systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+            // Allocate enough memory for Minecraft client (NeoForge + mods)
+            jvmArguments.addAll '-Xmx4G', '-Xms2G'
         }
 
         server {
